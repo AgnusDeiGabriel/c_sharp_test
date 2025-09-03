@@ -1,0 +1,14 @@
+C:\Users\Agnus Dei Gabriel\c_sharp_test\bin\Debug\net9.0\c_sharp_test.exe
+C:\Users\Agnus Dei Gabriel\c_sharp_test\bin\Debug\net9.0\c_sharp_test.deps.json
+C:\Users\Agnus Dei Gabriel\c_sharp_test\bin\Debug\net9.0\c_sharp_test.runtimeconfig.json
+C:\Users\Agnus Dei Gabriel\c_sharp_test\bin\Debug\net9.0\c_sharp_test.dll
+C:\Users\Agnus Dei Gabriel\c_sharp_test\bin\Debug\net9.0\c_sharp_test.pdb
+C:\Users\Agnus Dei Gabriel\c_sharp_test\obj\Debug\net9.0\c_sharp_test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Agnus Dei Gabriel\c_sharp_test\obj\Debug\net9.0\c_sharp_test.AssemblyInfoInputs.cache
+C:\Users\Agnus Dei Gabriel\c_sharp_test\obj\Debug\net9.0\c_sharp_test.AssemblyInfo.cs
+C:\Users\Agnus Dei Gabriel\c_sharp_test\obj\Debug\net9.0\c_sharp_test.csproj.CoreCompileInputs.cache
+C:\Users\Agnus Dei Gabriel\c_sharp_test\obj\Debug\net9.0\c_sharp_test.dll
+C:\Users\Agnus Dei Gabriel\c_sharp_test\obj\Debug\net9.0\refint\c_sharp_test.dll
+C:\Users\Agnus Dei Gabriel\c_sharp_test\obj\Debug\net9.0\c_sharp_test.pdb
+C:\Users\Agnus Dei Gabriel\c_sharp_test\obj\Debug\net9.0\c_sharp_test.genruntimeconfig.cache
+C:\Users\Agnus Dei Gabriel\c_sharp_test\obj\Debug\net9.0\ref\c_sharp_test.dll
